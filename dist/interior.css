@@ -1,0 +1,140 @@
+.inner:has(.interior-hero) {
+  padding-block: clamp(18px, 3vw, 36px) clamp(52px, 7vw, 94px);
+}
+.interior-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(28px, 6vw, 74px);
+  margin-bottom: clamp(28px, 5vw, 55px);
+  border: 1px solid #643e80;
+  border-radius: clamp(16px, 3vw, 32px);
+  background: radial-gradient(ellipse at 100% 0%, #74508e 0%, transparent 60%), #341b50;
+  color: #fff;
+}
+.interior-hero::after {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  width: 43%;
+  height: 100%;
+  background: repeating-radial-gradient(ellipse at 100% 0%, transparent 0 26px, #fff 27px 28px, transparent 29px 45px);
+  opacity: .09;
+  content: "";
+}
+.interior-hero .eyebrow { color: #f9ca75; }
+.interior-hero .lead { max-width: 53ch; color: #f2eaf7; }
+.interior-hero .button { margin-top: 20px; }
+.interior-hero .button:focus-visible { outline-color: #fff; }
+.centre-jumps { margin-block: 12px 24px; }
+.centre-jumps ul { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.centre-jumps a {
+  display: block;
+  padding: 8px 13px;
+  border: 1px solid #d7c7e1;
+  border-radius: 999px;
+  background: #fff;
+  color: #542e70;
+  font-size: .85rem;
+  font-weight: 800;
+}
+.centre-jumps a:hover { background: #f0e5f6; }
+.centre-card { scroll-margin-top: 22px; }
+.centre-card:target {
+  border-color: #795296;
+  box-shadow: 0 0 0 3px #e1d1eb, 0 12px 28px #38214e18;
+}
+#programmes .centre-card { border-top: 3px solid #825da0; }
+#programmes .centre-title h3 { line-height: 1.25; }
+#programmes .centre-details > div:not(:first-child) {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+#programmes .centre-details > div:not(:first-child) > dd {
+  margin: 0;
+  color: #542e70;
+  font-weight: 800;
+  text-align: right;
+}
+#administration .org-chart { margin-inline: auto; }
+#administration .officer-message {
+  margin-inline: auto;
+  max-width: 78ch;
+  padding: clamp(20px, 4vw, 44px);
+  border-left: 4px solid #d6a951;
+  scroll-margin-top: 22px;
+}
+#administration .message-body p { line-height: 1.8; }
+.faculty-note { max-width: 55ch; color: #62546c; }
+.faculty-tiles article { border-top: 3px solid #825da0; }
+.interior-text-link {
+  display: inline-flex;
+  gap: .5em;
+  margin-top: 22px;
+  color: #542e70;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.enrol-guide {
+  margin: 22px 0;
+  padding: 14px 22px;
+  border-left: 3px solid #be8d38;
+  border-radius: 0 12px 12px 0;
+  background: #f7eddc;
+}
+.enrol-guide h3 { margin: 0; font-size: 1rem; }
+.enrol-guide ul { margin: .6em 0 .2em; padding-left: 1.2em; line-height: 1.65; }
+#students-corner .enrolment { scroll-margin-top: 20px; }
+#enrolment fieldset {
+  margin-bottom: 22px;
+  padding: 12px clamp(12px, 2vw, 22px) 19px;
+  border: 1px solid #e0d2e9;
+  border-radius: 12px;
+}
+#enrolment legend { margin: 0; padding-inline: 8px; color: #542e70; }
+#enrolment input[type=file]::file-selector-button {
+  padding: .45em .65em;
+  border: 0;
+  border-radius: 6px;
+  background: #eee5f4;
+  color: #341b50;
+  font: inherit;
+  font-weight: 800;
+}
+#enrolment :is(button[type=button],.button) { min-height: 44px; }
+#gallery .gallery { max-width: none; }
+.campus-gallery { grid-template-columns: repeat(3,minmax(0,1fr)); }
+#gallery .gallery button span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  position: static;
+  width: auto;
+  height: auto;
+  background: transparent;
+  color: #261a38;
+  font-size: .95rem;
+  border: 0;
+  box-shadow: none;
+  transform: none;
+}
+#gallery .gallery button b { color: #8356a2; }
+#gallery .gallery button img { aspect-ratio: 16/11; }
+#gallery .gallery button:hover { filter: none; border-color: #795296; }
+#gallery .gallery-secondary-title { margin-top: 40px; }
+.login-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); align-items: start; gap: 18px; }
+#login .login-grid .panel { max-width: none; margin: 0; }
+#login .login-grid .admin-access { border-top: 3px solid #825da0; }
+#login .visitor-access { background: #f7f0f9; }
+@media(max-width: 720px) {
+  .campus-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .login-grid { grid-template-columns: 1fr; }
+}
+@media(max-width: 490px) {
+  .campus-gallery,.classroom-gallery { grid-template-columns: 1fr; }
+}

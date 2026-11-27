@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="ITDA Arohan programme portal"><title>Students Corner | ITDA Arohan</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="interior.css"><script src="application-pdf.js" defer></script><script src="app.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap masthead"><img class="site-logo" src="images/itda-paderu-logo.jpg" width="265" height="260" alt="ITDA Paderu logo"><a class="brand" href="index.html"><span>ITDA <b>AROHAN</b><small>LEARNING PORTAL</small></span></a><img class="site-logo" src="images/arohan-logo.png" width="327" height="309" alt="Arohan AI Fellowship Programme logo"></div><div class="wrap top"><nav id="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="programmes.html">Programmes</a><a href="administration.html">Administration</a><a href="faculty.html">Faculty</a><a href="students-corner.html" aria-current="page">Students Corner</a><a href="gallery.html">Gallery</a><a href="centre-admin.html">Centre Admin Login</a><a class="login-link" href="login.html">Super Admin Login</a></nav></div></header><main id="main" tabindex="-1"><section id="students-corner" class="page inner wrap">
+    <div class="interior-hero">
+      <p class="eyebrow">Applications</p>
+      <h1>Students Corner</h1>
+      <p class="lead">Apply for the AAROHAN AI Training Programme and download a copy of your application.</p><a class="button gold" href="#enrolment">Start application<span aria-hidden="true">↗</span></a>
+    </div>
+
+  <h2 class="subheading">Student Enrol Form</h2>
+  <p class="lead" id="enrolment-note">Submit the form to ITDA Arohan Administration. Download the completed application as a PDF after submission. The Aadhaar number stays on this device.</p>
+  <aside class="enrol-guide" aria-label="Before you apply">
+      <h3>Before you apply</h3>
+      <ul><li>Choose your course and training centre.</li><li>Have your student and contact details ready.</li><li>If you want to include a photo or signature, prepare a JPG or PNG up to 512 KB per file.</li></ul>
+    </aside>
+    <form id="enrolment" class="panel enrolment" autocomplete="off" aria-describedby="enrolment-note">
+    <fieldset><legend>Course and centre</legend><div class="enrol-grid">
+      <div><label for="course">Choose Course</label><select id="course" required><option value="">Choose a course</option><option>AAROHAN AI Training Programme</option></select></div>
+      <div><label for="enrolCentre">Choose Centre</label><select id="enrolCentre" required><option value="">Choose a centre</option><option>ITDA-Paderu</option><option>YTC-Chinthapalli</option><option>YTC-Koyyuru</option><option>YTC-Araku</option><option>YTC-Pedabayalu</option></select></div>
+    </div></fieldset>
+    <fieldset><legend>Student details</legend><div class="enrol-grid">
+      <div><label for="surname">Surname</label><input id="surname" type="text" required></div>
+      <div><label for="givenName">Name</label><input id="givenName" type="text" required></div>
+      <div><label for="father">Father’s Name</label><input id="father" type="text" required></div>
+      <div><label for="mother">Mother’s Name</label><input id="mother" type="text" required></div>
+      <div><label for="birth">Date of Birth</label><input id="birth" type="date" required></div>
+      <div><label for="aadhaar">Aadhaar Number (optional)</label><input id="aadhaar" type="password" inputmode="numeric" pattern="[0-9]{12}" maxlength="12" aria-describedby="aadhaar-note"><small id="aadhaar-note">Optional. Only the last four digits appear in your PDF. The number is excluded from the application sent to Administration.</small></div>
+      <div><label for="qualification">Qualification</label><input id="qualification" type="text" required></div>
+      <div><label for="village">Village</label><input id="village" type="text" required></div>
+      <div><label for="mandal">Mandal</label><input id="mandal" type="text" required></div>
+      <div><label for="district">District</label><input id="district" type="text" required></div><div><label for="state">State</label><input id="state" type="text" value="Andhra Pradesh" readonly></div>
+      <div><label for="email">E-mail</label><input id="email" type="email" required></div>
+      <div><label for="contact">Contact</label><input id="contact" type="tel" inputmode="tel" required></div>
+    </div></fieldset>
+    <fieldset><legend>Photo and signature</legend><p id="upload-help">Upload a JPG or PNG, up to 512 KB per file. Attachments are sent with the application.</p><div class="enrol-grid"><div><label for="photo">Student photo (optional)</label><input id="photo" type="file" accept="image/jpeg,image/png" aria-describedby="upload-help"></div><div><label for="signature">Signature (optional)</label><input id="signature" type="file" accept="image/jpeg,image/png" aria-describedby="upload-help"></div></div></fieldset>
+    <button type="button" class="button purple" id="submitEnrolment">Submit</button>
+  <p id="enrolResult" role="status" aria-live="polite"></p><button type="button" class="button purple" id="downloadReceipt" hidden>Download application PDF</button></form>
+
+</section></main><footer><div class="wrap footer"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">↗</span><span>ITDA <b>AROHAN</b></span></a><span>ITDA Arohan portal preview</span></div></footer></body></html>

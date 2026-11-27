@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="ITDA Arohan programme portal"><title>Centre Admin Login | ITDA Arohan</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="interior.css"><script src="app.js" defer></script><link rel="stylesheet" href="centre-admin.css"><script src="centre-details.js" defer></script><script src="centre-admin.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap masthead"><img class="site-logo" src="images/itda-paderu-logo.jpg" width="265" height="260" alt="ITDA Paderu logo"><a class="brand" href="index.html"><span>ITDA <b>AROHAN</b><small>LEARNING PORTAL</small></span></a><img class="site-logo" src="images/arohan-logo.png" width="327" height="309" alt="Arohan AI Fellowship Programme logo"></div><div class="wrap top"><nav id="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="programmes.html">Programmes</a><a href="administration.html">Administration</a><a href="faculty.html">Faculty</a><a href="students-corner.html">Students Corner</a><a href="gallery.html">Gallery</a><a href="centre-admin.html" aria-current="page">Centre Admin Login</a><a class="login-link" href="login.html">Super Admin Login</a></nav></div></header><main id="main" tabindex="-1"><section class="page inner wrap" id="centreDashboard" data-mode="centre">
+    <div class="page-mast interior-hero"><h1>Centre Admin Login</h1><p class="lead">Sign in with your assigned account to view enrolments and upload attendance, results and notices for your centre.</p></div>
+    <section class="panel centre-panel"><h2>Account access</h2><p id="centreAccessStatus" role="status">Checking your account…</p>
+      <a class="button purple" href="/signin-with-chatgpt?returnTo=%2Fcentre-admin" target="_top">Continue with Cloudflare Access</a>
+    </section>
+    <div id="centreDashboardContent" hidden><section class="panel centre-panel" id="centreDetailsEditor" hidden aria-labelledby="centreDetailsTitle"><h2 id="centreDetailsTitle">Manage programme centre details</h2><p>Choose a field tab, enter its value and save. You can also record the date the information applies to.</p><div id="centreDetailsSelect" hidden><label for="profileCentre">Centre</label><select id="profileCentre"></select></div><p id="centreDetailsStatus" role="status"></p><div class="centre-field-tabs" id="centreFieldTabs" role="tablist" aria-label="Centre detail fields"></div><div id="centreDetailFields" role="tabpanel" tabindex="0"></div></section>
+
+      <section class="panel centre-panel"><h2>Student enrolments by centre</h2><div class="centre-admin-grid"><div><label for="applicationCentre">Centre</label><select id="applicationCentre"><option>ITDA-Paderu</option><option>YTC-Chinthapalli</option><option>YTC-Koyyuru</option><option>YTC-Araku</option><option>YTC-Pedabayalu</option></select></div></div><button type="button" class="button purple" id="openApplications">View enrolment applications</button><p id="adminStatus" role="status"></p><a id="adminSignIn" class="button purple" href="/signin-with-chatgpt?returnTo=%2Fcentre-admin" target="_top" hidden>Continue with Cloudflare Access</a><div id="applications"></div><button type="button" class="button purple" id="moreApplications" hidden>Load more applications</button></section>
+      <section class="panel centre-panel" id="reviewerPanel" hidden aria-labelledby="reviewerTitle">
+        <h2 id="reviewerTitle">Enrolment approval access</h2>
+        <p>Give an existing private-site visitor permission to review and approve applications for your centre.</p>
+        <form id="reviewerForm" class="centre-admin-grid"><div><label for="reviewerEmail">Reviewer account email</label><input type="email" maxlength="254" id="reviewerEmail" required></div><button class="button purple" type="submit">Grant approval access</button></form>
+        <p id="reviewerStatus" role="status"></p><ul class="admin-records" id="reviewerList"></ul>
+      </section>
+      <section class="panel centre-panel" id="centreUploadPanel" aria-labelledby="uploadTitle"><h2 id="uploadTitle">Upload centre records</h2><p>Upload attendance, results or notices as a PDF or UTF-8 CSV file, up to 2 MB. Files are visible to authorised administrators.</p>
+        <form id="documentUpload" class="centre-admin-grid">
+          <div><label for="recordCentre">Centre</label><select id="recordCentre" required><option value="">Choose a centre</option><option>ITDA-Paderu</option><option>YTC-Chinthapalli</option><option>YTC-Koyyuru</option><option>YTC-Araku</option><option>YTC-Pedabayalu</option></select></div>
+          <div><label for="recordCategory">Record type</label><select id="recordCategory" required><option value="">Choose a type</option><option>Attendance</option><option>Results</option><option>Notices</option></select></div>
+          <div><label for="recordTitle">Title</label><input id="recordTitle" maxlength="120" required></div>
+          <div><label for="recordDate">Record date</label><input id="recordDate" type="date" required></div>
+          <div class="admin-file"><label for="recordFile">Choose PDF or CSV file</label><input id="recordFile" type="file" accept=".pdf,.csv,application/pdf,text/csv" required></div>
+          <button type="submit" class="button purple">Upload file</button>
+        </form><p id="documentStatus" role="status"></p>
+      </section>
+      <section class="panel centre-panel" id="centreFilesPanel" aria-labelledby="filesTitle"><h2 id="filesTitle">Uploaded files</h2><p id="documentListStatus" role="status"></p><ul class="admin-records" id="centreDocuments"></ul><button id="moreDocuments" class="button purple" type="button" hidden>Load more files</button></section>
+    </div>
+  </section></main><footer><div class="wrap footer"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">↗</span><span>ITDA <b>AROHAN</b></span></a><span>ITDA Arohan portal preview</span></div></footer></body></html>

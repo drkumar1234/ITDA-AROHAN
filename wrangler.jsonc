@@ -1,0 +1,19 @@
+{
+  "name": "itda-arohan",
+  "account_id": "206b7e3d3b015967ca2887963ed7e30e",
+  "main": "cloudflare.mjs",
+  "compatibility_date": "2026-11-27",
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BUCKET"
+    }
+  ]
+}
