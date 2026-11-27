@@ -8,7 +8,9 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "migrations_dir": "drizzle"
+      "migrations_dir": "drizzle",
+      "database_name": "itda-arohan-db",
+      "database_id": "f9850716-7ae5-4728-a757-ff99a86995c0"
     }
   ],
   "r2_buckets": [
