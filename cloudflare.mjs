@@ -1,9 +1,10 @@
 import site from './dist/server/index.js';
+import {d1Files} from './d1-files.mjs';
 
 export default {
   async fetch(request, env, context) {
     const identity = await context.access?.getIdentity().catch(() => null);
-    if (!identity?.email || !identity?.sub) {
+    if (!identity?.email) {
       return new Response('Cloudflare Access sign-in is required.', {
         status: 403, headers: {'Cache-Control':'no-store'}
       });
@@ -17,8 +18,8 @@ export default {
     for (const key of [...headers.keys()]) {
       if (key.startsWith('oai-authenticated-')) headers.delete(key);
     }
-    headers.set('oai-authenticated-user-id', identity.sub);
+    headers.set('oai-authenticated-user-id', identity.sub || identity.user_uuid || identity.email.toLowerCase());
     headers.set('oai-authenticated-user-email', identity.email.toLowerCase());
-    return site.fetch(new Request(request,{headers}),env);
+    return site.fetch(new Request(request,{headers}),{...env,BUCKET:d1Files(env.DB)});
   }
 };
